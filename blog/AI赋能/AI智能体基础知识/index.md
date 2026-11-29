@@ -1,5 +1,7 @@
 # AI 智能体基础知识
 
+<p style="text-align:center;margin:4px 0 22px;"><span style="display:inline-block;padding:5px 14px;font-size:13px;font-weight:600;letter-spacing:.4px;color:#9a3412;background:#fff7ed;border:1px solid #fdba74;border-radius:999px;">本文 100% 由 AI 生成</span></p>
+
 > 大模型解决了“会回答”，智能体要解决的是“会做事”。这篇文章不堆术语，尽量用“一次真实任务”的视角，把 Agent 的基本概念、运行方式和上手方法讲清楚。
 
 ## 一. 先把它想成一个“会自己动手的实习生”
