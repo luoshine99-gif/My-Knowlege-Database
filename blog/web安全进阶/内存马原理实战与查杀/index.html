@@ -140,6 +140,45 @@ window.MathJax = {
   
     <li>
       <span class="tree-toggle collapsed"></span>
+      <span class="section-link" style="cursor: pointer;"><strong>AI 与网络安全</strong></span>
+      <div class="tree-children hidden" style="display: none;">
+        
+
+
+
+  
+  
+  
+    
+  
+
+<ul class="tree-list">
+  
+    <li>
+      <div class="tree-item-wrapper">
+        <span style="width: 15px; display: inline-block; flex-shrink: 0;"></span>
+        <a href="../../../blog/AI%E4%B8%8E%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/AI%E6%99%BA%E8%83%BD%E4%BD%93%E5%9F%BA%E7%A1%80%E7%9F%A5%E8%AF%86/" class="article-link" data-summary="本文 100% 由 AI 生成
+AI 智能体基础知识 大模型解决了“会回答”，智能体要解决的是“会做事”。这篇文章不堆术语，尽量用“一次真实任务”的视角，把 Agent 的基本概念、运行方式和上手方法讲清楚。
+一. 先把它想成一个“会自己动手的实习生” 你可以把一个 AI 智能体理解成刚入职的实习生：你交代的是目标，而不是每一步怎么点鼠标。他会先想清楚要做什么，再去查资料、打开系统、调用接口，做完之后把结果交给你；如果中途发现不对，还会自己调整方案。
+一个系统要被称为智能体，通常要同时满足三点：
+目标驱动：你给的是“把这件事办成”，而不是一条条指令； 自主决策：下一步做什么，由模型在运行时决定，而不是写死在代码里； 与环境交互：能调用工具、读写数据，并根据真实结果调整后续动作。 用这三个条件可以快速区分几类系统：
+只回答问题、不接触外部世界：对话模型（Chatbot）； 按固定顺序调用接口、分支在开发时就写好：工作流（Workflow）； 围绕目标自己决定下一步、边走边看：智能体（Agent）。 图 1：感知、决策（大模型）、行动（工具）与记忆构成一个闭环。
+二. 它和聊天机器人、工作流有什么不同 很多同学第一次接触 Agent，会以为“能调用接口的 ChatGPT”就是 Agent。其实差别主要在“谁来决定下一步”。
+对比项 聊天机器人 工作流 AI 智能体 输入 一次问题 固定流程的入口参数 一个目标 下一步由谁决定 无 开发时写死 模型运行时决定 是否使用工具 一般不用 按编排调用 自主选择工具 状态 主要靠上下文 流程内变量 短期 &#43; 长期记忆 可控性 高 很高 较低，需要约束 适用场景 问答、创作 规则明确的业务 路径不确定的开放任务 一个很实用的判断标准：如果流程能被画成一张确定的流程图，优先用工作流；只有当“下一步走哪条路”连你自己都说不清时，才值得上智能体。 实际项目里，两者经常混用：智能体负责临场判断，关键节点调用稳定的工作流。
+">AI 智能体基础知识</a>
+        
+      </div>
+    </li>
+  
+
+  
+</ul>
+
+      </div>
+    </li>
+  
+    <li>
+      <span class="tree-toggle collapsed"></span>
       <span class="section-link" style="cursor: pointer;"><strong>web安全进阶</strong></span>
       <div class="tree-children hidden" style="display: none;">
         
@@ -324,39 +363,6 @@ AWS 控制台操作 AWS 命令行工具操作 AWS SDK 操作 REST API 操作，�
       </div>
     </li>
   
-
-  
-</ul>
-
-      </div>
-    </li>
-  
-    <li>
-      <span class="tree-toggle collapsed"></span>
-      <span class="section-link" style="cursor: pointer;"><strong>AI 与网络安全</strong></span>
-      <div class="tree-children hidden" style="display: none;">
-        
-
-
-
-  
-  
-  
-    
-  
-
-<ul class="tree-list">
-  
-    <li>
-      <div class="tree-item-wrapper">
-        <span style="width: 15px; display: inline-block; flex-shrink: 0;"></span>
-        <a href="../../../blog/AI%E4%B8%8E%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8/AI%E6%99%BA%E8%83%BD%E4%BD%93%E5%9F%BA%E7%A1%80%E7%9F%A5%E8%AF%86/" class="article-link" data-summary="大模型解决了“会回答”，智能体要解决的是“会做事”。这篇文章不堆术语，尽量用“一次真实任务”的视角，把 Agent 的基本概念、运行方式和上手方法讲清楚。 一. 先把它想成一个“会自己动手的实习生” 你可以把一个 AI 智能体理解成刚入职的实习生：你交代的是目标，而不是每一步怎么点鼠标。他会先想清楚要做什么，再去查资料、打开系统、调用接口，做完之后把结果交给你；如果中途发现不对，还会自己调整方案。 一个系统要被称为智能体，通常要同时满足三点： 目标驱动 ：你给的是“把这件事办成”，而不是一条条指令； 自主决策 ：下一步做什么，由模型在运行时决定，而不是写死在代码里； 与环境交互 ：能调用工具、读写数据，并根据真实结果调整后续动作。 用这三个条件可以快速区分几类系统： 只回答问题、不接触外部世界： 对话模型（Chatbot） ； 按固定顺序调用接口、分支在开发时就写好： 工作流（Workflow） ； 围绕目标自己决定下一步、边走边看： 智能体（Agent） 。 图 1：感知、决策（大模型）、行动（工具）与记忆构成一个闭环。 二. 它和聊天机器人、工作流有什么不同 很多同学第一次接触 Agent，会以为“能调用接口的 ChatGPT”就是 Agent。其实差别主要在“谁来决定下一步”。 对比项 聊天机器人 工作流 AI 智能体 输入 一次问题 固定流程的入口参数 一个目标 下一步由谁决定 无 开发时写死 模型运行时决定 是否使用工具 一般不用 按编排调用 自主选择工具 状态 主要靠上下文 流程内变量 短期 + 长期记忆 可控性 高 很高 较低，需要约束 适用场景 问答、创作 规则明确的业务 路径不确定的开放任务 一个很实用的判断标准： 如果流程能被画成一张确定的流程图，优先用工作流；只有当“下一步走哪条路”连你自己都说不清时，才值得上智能体。 实际项目里，两者经常混用：智能体负责临场判断，关键节点调用稳定的工作流。 三. 它是怎么工作的：一次任务的完整闭环 抛开各种框架，一次 Agent 执行基本都遵循同一个循环： 接收目标 ：用户给出任务，以及必要的约束（时间、范围、不能做什么）； 思考规划 ：模型理解目标，拆出子任务，判断需要哪些信息； 选择工具 ：决定调用搜索、代码执行、数据库还是业务 API； 执行行动 ：由外部程序真正执行工具调用（模型自己不能执行）； 观察结果 ：把工具返回放回上下文，检查是否符合预期； 继续或收尾 ：信息不够就再循环一轮，够了就组织答案交付。 这个“推理 → 行动 → 观察”的循环，就是常说的 ReAct 。 图 2：ReAct 让模型根据真实反馈修正路线，而不是一次性把答案编完。 需要特别强调第 4 步： 模型只输出“调用意图”，真正执行的是外部程序。 模型给出的是一段结构化参数，宿主程序校验后才去访问网络、数据库或文件系统，然后把结果回传给模型。 图 3：一次工具调用的六步链路。安全控制点主要在“参数校验”和“执行”之间。 四. 想用起来，抓住这 5 个设计点 4.1 先选对场景 适合 Agent 不适合 Agent 路径不固定，需要临场判断 步骤完全固定、要求强审计 需要跨多个系统查资料 单次查询就能解决 允许人工复核结果 错误代价极高且不可回滚 任务可以拆成子目标 对延迟和成本极敏感 4.2 目标要具体 目标写得越模糊，模型越容易“自由发挥”。对比一下： 差： 帮我处理一下安全问题。 好： 统计过去 7 天新增的高危漏洞，按业务线分组，输出一份不超过 500 字的日报，数据来自漏洞平台 API，不要执行任何修复操作。 好目标通常包含四要素： 做什么、范围多大、交付什么格式、绝对不能做什么 。 4.3 工具要“少而清楚” 工具不是越多越好。每多一个工具，模型就多一次选错的机会。给工具时注意三点： 最小权限 ：">AI 智能体基础知识</a>
-        
-      </div>
-    </li>
-  
-
-  
 </ul>
 
       </div>
@@ -419,6 +425,16 @@ site:xxx.edu.cn sfz filetype: pdf|xls|doc site:xxx.edu.cn 初始密码 site:xxx.
   
 
 <ul class="tree-list">
+  
+    <li>
+      <div class="tree-item-wrapper">
+        <span style="width: 15px; display: inline-block; flex-shrink: 0;"></span>
+        <a href="../../../blog/%E5%AE%89%E5%85%A8%E7%AE%A1%E7%90%86/%E5%BA%94%E6%80%A5%E5%93%8D%E5%BA%94/" class="article-link" data-summary="应急响应 一. 企业安全应急响应流程（事件角度） 1.1 初始访问与入口点检测 1.1.1 Linux 下的初始访问检测 SSH 远程登录入口（常见的一个登录入口）：
+查看失败登录，识别爆破来源： //这条命令统计每个 IP 的失败次数并降序排列。 //如果某个 IP 在短时间内出现几十上百次失败，基本可以确认是自动化爆破。 # Debian/Ubuntu 系 grep &amp;amp;#34;Failed password&amp;amp;#34; /var/log/auth.log | awk &amp;amp;#39;{print $(NF-3)}&amp;amp;#39; | sort | uniq -c | sort -nr | head # RHEL/CentOS 系 grep &amp;amp;#34;Failed password&amp;amp;#34; /var/log/secure | awk &amp;amp;#39;{print $(NF-3)}&amp;amp;#39; | sort | uniq -c | sort -nr | head # Kali 机器 sudo journalctl -u ssh --no-pager | grep &amp;amp;#34;Failed password&amp;amp;#34; | awk &amp;amp;#39;{print $(NF-3)}&amp;amp;#39; | sort | uniq -c | sort -nr | head 查看成功登录，确认是否被突破： //重点关注：来自陌生 IP 的成功登录、非工作时间的登录、以及本不该交互登录的服务账户出现了 SSH 会话。 # Debian/Ubuntu grep &amp;amp;#34;Accepted&amp;amp;#34; /var/log/auth.log # RHEL/CentOS grep &amp;amp;#34;Accepted&amp;amp;#34; /var/log/secure # Kali 机器 sudo journalctl -u ssh | grep &amp;amp;#34;Failed password&amp;amp;#34; 用 last / lastb 快速看概况： last # 成功登录历史（来自 wtmp） lastb # 失败登录尝试（来自 btmp，需要 root） last -n 20 # 只看最近 20 条 用 journalctl 查 SSH 服务日志（systemd 系统）： //别忘了改日期 journalctl -u sshd --since &amp;amp;#34;2026-12-01&amp;amp;#34; --until &amp;amp;#34;2026-12-04&amp;amp;#34; Web 应用入口： 如果这台机器跑着 Nginx 或 Apache，Web 访问日志就是需要排查的。
+">应急响应</a>
+        
+      </div>
+    </li>
   
 
   
